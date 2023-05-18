@@ -6,5 +6,19 @@
 2. 点击RUN按钮下的External Tools按钮，配置DBC Importer工具。
 3. 生成新的DBC_SysDesc_Can_Network.arxml。
 4. 点击Generate ECU Configuration Wizard按钮。
-4. 点击Generate RTA-BSW按钮生成BSW代码。
-5. 点击Generate RTA-RTE按钮生成RTE代码。
+5. 点击Generate RTA-BSW按钮生成BSW代码。
+6. 点击Generate RTA-RTE按钮生成RTE代码。
+
+###代码生成过程中遇到的错误以及解决方法
+1. 报the number of instance of element DemApplicationDataType这类错误，直接去对应的地方删除多余的element。
+![错误1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/14183198-1a62-44d7-b76e-edba2488347a)
+2. 如果我们修改了CAN ID如ComTx_0x97修改成ComTx_0x98，那么通常会报system mapping不正确，我们修改完之后需要重新mapping一下。
+![错误2](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/5dfc46a6-50fc-4f8d-a401-311b86e8f03c)
+![错误3](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/3a30fc9f-97f1-4bb8-8c2b-cf1a2c985cf3)
+![错误4](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/2b290dfa-cc90-4cf7-929c-0a25e5b344c6)
+![错误5](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/4fd198b0-356d-4d4d-994d-24f566a25342)
+
+
+
+
+
