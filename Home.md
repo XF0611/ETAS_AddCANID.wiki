@@ -9,7 +9,8 @@
 5. 点击Generate RTA-BSW按钮生成BSW代码。
 6. 点击Generate RTA-RTE按钮生成RTE代码。
 
-###代码生成过程中遇到的错误以及解决方法
+###BSW代码生成过程中的注意点以及错误解决方法
+####修改CANID
 1. 报the number of instance of element DemApplicationDataType这类错误，直接去对应的地方删除多余的element。
 ![错误1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/14183198-1a62-44d7-b76e-edba2488347a)
 2. 如果我们修改了CAN ID如ComTx_0x97修改成ComTx_0x98，那么通常会报system mapping不正确，我们修改完之后需要重新mapping一下。
@@ -21,6 +22,18 @@
 ![错误6](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/adf133b4-d662-45b5-94cc-fb7fe37c9021)
 4. 如果没有错误，则会报显示成功。
 ![成功1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/5fb2649c-6582-4c94-8c1d-c75b94e3ed9d)
+
+###RTE代码生成过程中的注意点以及错误解决方法
+####修改CANID
+由于重新修改了CAN ID原先的RTE接口需要重新手动增加配置来生成。
+![RTE修改1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/715ca400-d297-4cec-869a-e11efb3cbe62)
+![RTE修改2](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/6ab57f10-f42a-4f96-b45f-8f22cdf29809)
+![RTE修改3](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/f03e2281-3900-4e68-8f37-27af30699560)
+![RTE修改4](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/d5cc07b5-1e03-41dc-a105-f71813ff6df3)
+![RTE修改5](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/b7d6812e-3e4c-41d2-b2e7-386619ae9cea)
+![RTE修改6](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/68dda3e8-cf0a-4152-9bdb-602ce43c061f)
+
+
 
 
 
