@@ -17,6 +17,11 @@
 ![错误3](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/3a30fc9f-97f1-4bb8-8c2b-cf1a2c985cf3)
 ![错误4](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/2b290dfa-cc90-4cf7-929c-0a25e5b344c6)
 ![错误5](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/4fd198b0-356d-4d4d-994d-24f566a25342)
+3. 报the numner of instance of element "DemDataElementDataSize"这类错误，直接去对应地方添加DemDataElementDataType。
+![错误6](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/adf133b4-d662-45b5-94cc-fb7fe37c9021)
+4. 如果没有错误，则会报显示成功。
+![成功1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/5fb2649c-6582-4c94-8c1d-c75b94e3ed9d)
+
 
 
 
