@@ -32,7 +32,15 @@
 ![RTE修改4](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/d5cc07b5-1e03-41dc-a105-f71813ff6df3)
 ![RTE修改5](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/b7d6812e-3e4c-41d2-b2e7-386619ae9cea)
 ![RTE修改6](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/68dda3e8-cf0a-4152-9bdb-602ce43c061f)
-
+####增加CAN发送ID和CAN接收ID
+#####添加发送和接收接口
+#####在OUTP_SWC和INP_SWC中添加发送和接收Port
+#####在OUTP_SWC的IB_OUTP_SWC中Runnable(即RTE中的发送函数如RE_OUTP_SWC)的DataSendPoints中添加发送报文的data send points(这里的发送报文只是简单的数据发送接口，也可以定义其他的接口如服务接口)
+#####在INP_SWC的IB_INP_SWC中Runnable(即RTE中的函数接收函数如RE_INP_SWC)的DataReceivePointbyArguments中添加接收报文的data receive points(这里的接收报文只是简单的数据接收接口，也可以是服务接口或者DataReceivePointbyValues)
+#####在ETAS_FlatView中添加portprototype(发送接口添加pportprototype，接收接口添加rportprototype)
+#####在ETAS_FlatView的Delegation Connection目录下添加DelegationSwConnector
+#####由于新增了发送报文和接收报文，所以需要重新进行SendReceiverToSignal的mapping
+#####在ETAS_FlatMap中新增发送报文和接收报文的信号并完成Upstreamreference和Ecuextractreference的关联
 
 
 
