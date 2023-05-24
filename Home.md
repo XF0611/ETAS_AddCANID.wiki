@@ -70,6 +70,9 @@
 
 #####注意添加CAN发送ID和接收ID后，注意MCAL的Mail_box顺序与ISOLAR配置顺序一致
 ![CAN_MailBox顺序修改](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9216d647-34a0-442c-b5d5-59b0cc0b1fb5)
+![CanCfg配置](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/66bd3e7a-d40a-4945-a968-a076dc1c845a)
+![CanPbcfg配置](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/4a6947bb-f2ca-42b0-b63c-4842155e8741)
+
 
 #####另外需要对应的CanHwFilterCode一致
 ![CANHwFilterCode修改](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/516d06f1-e1c7-4124-b095-ee60073f7b7e)
