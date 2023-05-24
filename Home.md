@@ -45,12 +45,14 @@
 
 #####在INP_SWC的IB_INP_SWC中Runnable(即RTE中的函数接收函数如RE_INP_SWC)的DataReceivePointbyArguments中添加接收报文的data receive points(这里的接收报文只是简单的数据接收接口，也可以是服务接口或者DataReceivePointbyValues)
 ![接收datareceivepoints](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/bafa5e3f-b0c9-4339-886d-cb48f8e87154)
-#####在ETAS_FlatView中添加portprototype(发送接口添加pportprototype，接收接口添加rportprototype)
 
-![发送报文delegation连接](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/e85cdf73-ba32-402b-b410-85e82b223fdc)
-![接收报文delegation连接](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9fd4c067-598c-4db2-9096-ebc15fcc7af8)
+#####在ETAS_FlatView中添加portprototype(发送接口添加pportprototype，接收接口添加rportprototype)
+![发送报文flatviewport](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/e99866dc-0077-414f-b604-d07ff4283a18)
+![接收报文flatviewport](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/0bf0cb06-645c-48bd-b5e3-09131ea86c5e)
 
 #####在ETAS_FlatView的Delegation Connection目录下添加DelegationSwConnector
+![发送报文delegation连接](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/e85cdf73-ba32-402b-b410-85e82b223fdc)
+![接收报文delegation连接](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9fd4c067-598c-4db2-9096-ebc15fcc7af8)
 
 #####由于新增了发送报文和接收报文，所以需要重新进行SendReceiverToSignal的mapping
 ![发送接收报文重新mapping](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/ad27e1c0-af37-41f4-ad0a-f400bbbe052c)
@@ -60,6 +62,17 @@
 ![发送报文flatmap](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/22040413-19b7-406f-8acb-5068a2f40672)
 ![接收报文flatmap](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9c9ab15b-45f2-445b-b113-962b27c5a14f)
 
+#####添加CAN接收的call back接口
+![callbcak1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/f8790c0e-f42b-4386-a9fb-e2cb09913b19)
+![callback2](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/e168a9f6-bf62-42f1-a6a4-6225e549a65c)
+![callback3](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/314edd0d-0b11-44f0-be64-f3263a4eda65)
+![callback4](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/3821c69f-33cf-4473-8f59-cc12ef0a7bf8)
+
+#####注意添加CAN发送ID和接收ID后，注意MCAL的Mail_box顺序与ISOLAR配置顺序一致
+![CAN_MailBox顺序修改](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9216d647-34a0-442c-b5d5-59b0cc0b1fb5)
+
+#####另外需要对应的CanHwFilterCode一致
+![CANHwFilterCode修改](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/516d06f1-e1c7-4124-b095-ee60073f7b7e)
 
 
 
