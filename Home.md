@@ -34,15 +34,31 @@
 ![RTE修改6](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/68dda3e8-cf0a-4152-9bdb-602ce43c061f)
 ####增加CAN发送ID和CAN接收ID
 #####添加发送和接收接口
+![port添加](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/ab115f6f-a940-4406-bbae-dc9409fdc5fc)
+
 #####在OUTP_SWC和INP_SWC中添加发送和接收Port
+![发送报文port添加](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/0f177480-c5bc-42c2-885d-68159495903b)
+![接收报文添加](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/393ad3fa-7060-4a44-96f1-9c3cfcb7363d)
+
 #####在OUTP_SWC的IB_OUTP_SWC中Runnable(即RTE中的发送函数如RE_OUTP_SWC)的DataSendPoints中添加发送报文的data send points(这里的发送报文只是简单的数据发送接口，也可以定义其他的接口如服务接口)
+![发送报文datasendpoints](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/67042633-527f-4811-a552-24ec17f264de)
+
 #####在INP_SWC的IB_INP_SWC中Runnable(即RTE中的函数接收函数如RE_INP_SWC)的DataReceivePointbyArguments中添加接收报文的data receive points(这里的接收报文只是简单的数据接收接口，也可以是服务接口或者DataReceivePointbyValues)
+![接收datareceivepoints](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/bafa5e3f-b0c9-4339-886d-cb48f8e87154)
 #####在ETAS_FlatView中添加portprototype(发送接口添加pportprototype，接收接口添加rportprototype)
+
+![发送报文delegation连接](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/e85cdf73-ba32-402b-b410-85e82b223fdc)
+![接收报文delegation连接](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9fd4c067-598c-4db2-9096-ebc15fcc7af8)
+
 #####在ETAS_FlatView的Delegation Connection目录下添加DelegationSwConnector
+
 #####由于新增了发送报文和接收报文，所以需要重新进行SendReceiverToSignal的mapping
+![发送接收报文重新mapping](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/ad27e1c0-af37-41f4-ad0a-f400bbbe052c)
+![接收报文重新mapping](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/98768bf2-4346-4c14-b2f2-8834cc652251)
+
 #####在ETAS_FlatMap中新增发送报文和接收报文的信号并完成Upstreamreference和Ecuextractreference的关联
-
-
+![发送报文flatmap](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/22040413-19b7-406f-8acb-5068a2f40672)
+![接收报文flatmap](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/9c9ab15b-45f2-445b-b113-962b27c5a14f)
 
 
 
