@@ -78,6 +78,13 @@
 #####另外需要对应的CanHwFilterCode一致
 ![CANHwFilterCode修改](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/516d06f1-e1c7-4124-b095-ee60073f7b7e)
 
+#####编译错误修改
+![额外配置1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/bcb09bb9-9dd0-4219-acbb-e5871afcef03)
+![OS配置1](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/eef2be64-aebb-4a35-932f-92a6de9356c3)
+![OS配置2](https://github.com/XF0611/ETAS_AddCANID/assets/113955042/39502c34-21a1-4beb-a487-d0400dd0b608)
+
+
+
 
 
 
